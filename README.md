@@ -321,4 +321,4 @@ Verify `output/output.json` and `output/output.csv` are populated with real extr
 ---
 
 **Prepared by:** Gayathri  
-**GitHub:** [Add your GitHub Profile URL](https://github.com/gayathri78789/autonomous-lead-enrichment-agent)
+**GitHub:** (https://github.com/gayathri78789/autonomous-lead-enrichment-agent)
