@@ -1,0 +1,144 @@
+{
+  "generated_at": "2026-12-25T04:40:14.124967+00:00",
+  "total_domains": 3,
+  "results": [
+    {
+      "domain": "postman.com",
+      "normalized_url": "https://postman.com",
+      "company_overview": "Postman is an AI-native API platform designed for API engineering, helping developers and autonomous agents design, test, document, monitor, and govern APIs. The platform simplifies each step of the API lifecycle to streamline collaboration and accelerate software delivery.",
+      "target_audience": "Developers, QA engineers, API and platform teams, security and governance teams, startups, and enterprises.",
+      "contact_emails": [
+        "info@postman.com",
+        "info-jp@postman.com",
+        "help@postman.com"
+      ],
+      "leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO and Co-founder",
+          "linkedin_url": null,
+          "source_url": "https://www.postman.com/company/about-postman"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Co-founder",
+          "linkedin_url": null,
+          "source_url": "https://www.postman.com/company/about-postman"
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Co-founder",
+          "linkedin_url": null,
+          "source_url": "https://www.postman.com/company/about-postman"
+        }
+      ],
+      "confidence_score": 0.98,
+      "scraped_pages": [
+        "https://www.postman.com/",
+        "https://www.postman.com/company/contact-us",
+        "https://www.postman.com/company/about-postman",
+        "https://www.postman.com/company/contact-sales",
+        "https://www.postman.com/product",
+        "https://www.postman.com/pricing"
+      ],
+      "evidence_urls": [
+        "https://www.postman.com/",
+        "https://www.postman.com/company/contact-us",
+        "https://www.postman.com/company/about-postman",
+        "https://www.postman.com/company/contact-sales",
+        "https://www.postman.com/product",
+        "https://www.postman.com/pricing"
+      ],
+      "processing_status": "success",
+      "errors": [],
+      "token_usage": {
+        "input_tokens": 5766,
+        "output_tokens": 451,
+        "total_tokens": 6217,
+        "estimated_cost_usd": 0.002857
+      },
+      "extracted_at": "2026-12-25T04:36:59.789758+00:00"
+    },
+    {
+      "domain": "supabase.com",
+      "normalized_url": "https://supabase.com",
+      "company_overview": "Supabase is an open-source Postgres development platform that provides developers with a complete backend including databases, authentication, edge functions, real-time data, storage, and vector embeddings. It empowers teams to build and scale applications faster from prototypes to enterprise production.",
+      "target_audience": "Developers, startups, innovation teams, and enterprises building web, mobile, and AI-driven applications.",
+      "contact_emails": [
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "abuse@supabase.com",
+        "security@supabase.com",
+        "help-events@supabase.com"
+      ],
+      "leadership": [
+        {
+          "name": "Tracy Lane",
+          "role": "General Counsel",
+          "linkedin_url": null,
+          "source_url": "https://supabase.com/contact-us"
+        }
+      ],
+      "confidence_score": 0.96,
+      "scraped_pages": [
+        "https://supabase.com/",
+        "https://supabase.com/solutions/developers",
+        "https://supabase.com/solutions/postgres-developers",
+        "https://supabase.com/solutions/enterprise",
+        "https://supabase.com/contact-us",
+        "https://supabase.com/solutions/innovation-teams"
+      ],
+      "evidence_urls": [
+        "https://supabase.com/",
+        "https://supabase.com/solutions/developers",
+        "https://supabase.com/solutions/postgres-developers",
+        "https://supabase.com/solutions/enterprise",
+        "https://supabase.com/contact-us",
+        "https://supabase.com/solutions/innovation-teams"
+      ],
+      "processing_status": "success",
+      "errors": [],
+      "token_usage": {
+        "input_tokens": 4121,
+        "output_tokens": 337,
+        "total_tokens": 4458,
+        "estimated_cost_usd": 0.002079
+      },
+      "extracted_at": "2026-12-25T04:39:30.306638+00:00"
+    },
+    {
+      "domain": "vapi.ai",
+      "normalized_url": "https://vapi.ai",
+      "company_overview": "Vapi provides a unified platform for building, testing, and deploying advanced voice AI agents at enterprise scale. Its API-native infrastructure allows developers and businesses to configure real-time conversation flows, voice models, and integrations with low latency.",
+      "target_audience": "Developers, startups, and global enterprises looking to deploy scalable voice AI agents for customer support and sales.",
+      "contact_emails": [],
+      "leadership": [],
+      "confidence_score": 0.6,
+      "scraped_pages": [
+        "https://vapi.ai/",
+        "https://vapi.ai/customers",
+        "https://vapi.ai/pricing",
+        "https://vapi.ai/platform",
+        "https://vapi.ai/customers/amazon-ring",
+        "https://vapi.ai/customers/kavak"
+      ],
+      "evidence_urls": [
+        "https://vapi.ai/",
+        "https://vapi.ai/customers",
+        "https://vapi.ai/pricing",
+        "https://vapi.ai/platform",
+        "https://vapi.ai/customers/amazon-ring",
+        "https://vapi.ai/customers/kavak"
+      ],
+      "processing_status": "success",
+      "errors": [],
+      "token_usage": {
+        "input_tokens": 4266,
+        "output_tokens": 233,
+        "total_tokens": 4499,
+        "estimated_cost_usd": 0.001862
+      },
+      "extracted_at": "2026-12-25T04:40:13.732783+00:00"
+    }
+  ]
+}
