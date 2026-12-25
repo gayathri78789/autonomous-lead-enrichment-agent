@@ -317,3 +317,8 @@ Verify `output/output.json` and `output/output.csv` are populated with real extr
 - Optional external search integration (e.g., Tavily/SerpAPI) clearly separated from direct-website evidence to locate founder LinkedIn profiles.
 - Optional SQLite/PostgreSQL persistence and webhook notifications for CRM syncing.
 - Configurable sitemap (`/sitemap.xml`) parsing for deeper internal discovery.
+
+---
+
+**Prepared by:** Gayathri  
+**GitHub:** [Add your GitHub Profile URL](https://github.com/gayathri78789/autonomous-lead-enrichment-agent)
